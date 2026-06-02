@@ -1,0 +1,89 @@
+<svg viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="560" fill="#f8f9fa" rx="8"/>
+
+  <!-- Title -->
+  <text x="400" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">PIOSEE Re-evaluation Flow</text>
+  <text x="400" y="54" text-anchor="middle" font-size="12" fill="#666">Triggered when an ethical cheese layer raises a FLAG</text>
+
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#023e8a"/>
+    </marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2d6a4f"/>
+    </marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9d0208"/>
+    </marker>
+  </defs>
+
+  <!-- TRIGGER -->
+  <rect x="300" y="70" width="200" height="44" rx="22" fill="#ffdde1" stroke="#e63946" stroke-width="2"/>
+  <text x="400" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#9d0208">Layer FLAG</text>
+  <text x="400" y="106" text-anchor="middle" font-size="11" fill="#9d0208">A cheese layer raised an issue</text>
+
+  <line x1="400" y1="114" x2="400" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- P -->
+  <rect x="270" y="142" width="260" height="52" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="162" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">P — Problem</text>
+  <text x="400" y="182" text-anchor="middle" font-size="11" fill="#0077b6">What is the specific ethical issue flagged?</text>
+
+  <line x1="400" y1="194" x2="400" y2="214" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- I -->
+  <rect x="270" y="216" width="260" height="52" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="236" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">I — Interests</text>
+  <text x="400" y="256" text-anchor="middle" font-size="11" fill="#0077b6">Whose interests and values are at stake?</text>
+
+  <line x1="400" y1="268" x2="400" y2="288" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- O -->
+  <rect x="270" y="290" width="260" height="52" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="310" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">O — Options</text>
+  <text x="400" y="330" text-anchor="middle" font-size="11" fill="#0077b6">What alternative approaches exist?</text>
+
+  <line x1="400" y1="342" x2="400" y2="362" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- S -->
+  <rect x="270" y="364" width="260" height="52" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="384" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">S — Selection</text>
+  <text x="400" y="404" text-anchor="middle" font-size="11" fill="#0077b6">Which option best resolves the tension?</text>
+
+  <line x1="400" y1="416" x2="400" y2="436" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- E1 -->
+  <rect x="270" y="438" width="260" height="52" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="458" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">E — Execution</text>
+  <text x="400" y="478" text-anchor="middle" font-size="11" fill="#0077b6">How will the selected option be implemented?</text>
+
+  <line x1="400" y1="490" x2="400" y2="510" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- E2 -->
+  <rect x="270" y="512" width="260" height="30" rx="6" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+  <text x="400" y="532" text-anchor="middle" font-size="13" font-weight="bold" fill="#023e8a">E — Evaluation</text>
+
+  <!-- Decision diamond -->
+  <polygon points="400,548 440,562 400,576 360,562" fill="#ffe8a1" stroke="#f4a261" stroke-width="1.5"/>
+  <text x="400" y="565" text-anchor="middle" font-size="10" fill="#333">Flag resolved?</text>
+
+  <!-- Yes -> re-enter -->
+  <line x1="440" y1="562" x2="620" y2="562" stroke="#2d6a4f" stroke-width="1.5"/>
+  <line x1="620" y1="562" x2="620" y2="92" stroke="#2d6a4f" stroke-width="1.5"/>
+  <line x1="620" y1="92" x2="502" y2="92" stroke="#2d6a4f" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <text x="700" y="332" text-anchor="middle" font-size="10" fill="#2d6a4f" transform="rotate(90, 700, 332)">YES — Re-enter Layer Stack</text>
+
+  <!-- No -> restart PIOSEE -->
+  <line x1="360" y1="562" x2="180" y2="562" stroke="#9d0208" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <line x1="180" y1="562" x2="180" y2="152" stroke="#9d0208" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <line x1="180" y1="152" x2="268" y2="168" stroke="#9d0208" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-red)"/>
+  <text x="90" y="358" text-anchor="middle" font-size="10" fill="#9d0208" transform="rotate(-90, 90, 358)">NO — Restart PIOSEE</text>
+
+  <!-- Footer -->
+  <text x="400" y="595" text-anchor="middle" font-size="10" fill="#aaa">AITC Framework — Author: Mart van der Molen — PIOSEE adapted from aviation ethical decision-making practice</text>
+</svg>

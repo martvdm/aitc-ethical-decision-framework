@@ -1,0 +1,106 @@
+<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="#f8f9fa" rx="8"/>
+
+  <!-- Title -->
+  <text x="400" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">AITC — Ethical Cheese Layers</text>
+  <text x="400" y="56" text-anchor="middle" font-size="12" fill="#666">Based on the Swiss Cheese Model (Reason, 1990)</text>
+
+  <!-- Arrow: Case In -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e63946"/>
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2d6a4f"/>
+    </marker>
+  </defs>
+
+  <!-- Case label -->
+  <rect x="20" y="180" width="80" height="120" rx="8" fill="#dee2e6" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="60" y="232" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">CASE</text>
+  <text x="60" y="250" text-anchor="middle" font-size="11" fill="#555">/ Decision</text>
+
+  <!-- Arrow into Layer 1 -->
+  <line x1="100" y1="240" x2="130" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 1 -->
+  <rect x="132" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="168" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 1</text>
+  <text x="168" y="112" text-anchor="middle" font-size="9" fill="#555">Org. Pressure</text>
+  <!-- Holes -->
+  <ellipse cx="168" cy="165" rx="14" ry="22" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="168" cy="310" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow Layer 1 -> 2 -->
+  <line x1="204" y1="240" x2="230" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 2 -->
+  <rect x="232" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="268" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 2</text>
+  <text x="268" y="112" text-anchor="middle" font-size="9" fill="#555">Oversight</text>
+  <!-- Holes -->
+  <ellipse cx="268" cy="200" rx="13" ry="20" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="268" cy="330" rx="11" ry="16" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow Layer 2 -> 3 -->
+  <line x1="304" y1="240" x2="330" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 3 -->
+  <rect x="332" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="368" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 3</text>
+  <text x="368" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
+  <!-- Holes -->
+  <ellipse cx="368" cy="145" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="368" cy="280" rx="14" ry="22" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow Layer 3 -> 4 -->
+  <line x1="404" y1="240" x2="430" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 4 -->
+  <rect x="432" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="468" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 4</text>
+  <text x="468" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
+  <!-- Holes -->
+  <ellipse cx="468" cy="190" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="468" cy="320" rx="13" ry="19" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow Layer 4 -> 5 -->
+  <line x1="504" y1="240" x2="530" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 5 -->
+  <rect x="532" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="568" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 5</text>
+  <text x="568" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
+  <!-- Holes -->
+  <ellipse cx="568" cy="160" rx="13" ry="20" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="568" cy="300" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow Layer 5 -> Approved -->
+  <line x1="604" y1="240" x2="640" y2="240" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+
+  <!-- Approved -->
+  <rect x="642" y="210" width="100" height="60" rx="8" fill="#b7e4c7" stroke="#2d6a4f" stroke-width="1.5"/>
+  <text x="692" y="236" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b4332">APPROVED</text>
+  <text x="692" y="254" text-anchor="middle" font-size="10" fill="#2d6a4f">All layers passed</text>
+
+  <!-- FLAG arrow going down from a layer -->
+  <text x="268" y="400" text-anchor="middle" font-size="11" fill="#e63946" font-weight="bold">FLAG</text>
+  <line x1="268" y1="370" x2="268" y2="390" stroke="#e63946" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead-red)"/>
+
+  <!-- PIOSEE box -->
+  <rect x="180" y="408" width="176" height="50" rx="8" fill="#ffdde1" stroke="#e63946" stroke-width="1.5"/>
+  <text x="268" y="428" text-anchor="middle" font-size="12" font-weight="bold" fill="#9d0208">PIOSEE Re-evaluation</text>
+  <text x="268" y="447" text-anchor="middle" font-size="10" fill="#9d0208">Problem - Interests - Options</text>
+
+  <!-- Loop back arrow -->
+  <path d="M 180 433 Q 100 433 100 300 Q 100 240 130 240" stroke="#e63946" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowhead-red)"/>
+  <text x="90" y="380" text-anchor="middle" font-size="10" fill="#e63946" transform="rotate(-90, 90, 380)">Re-enter Layer 1</text>
+
+  <!-- Footer -->
+  <text x="400" y="470" text-anchor="middle" font-size="10" fill="#aaa">AITC Framework — Author: Mart van der Molen — Inspired by Reason (1990) and aviation safety practice</text>
+</svg>
