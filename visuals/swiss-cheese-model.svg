@@ -1,13 +1,12 @@
-<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<svg viewBox="0 0 1100 500" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
 
   <!-- Background -->
-  <rect width="800" height="480" fill="#f8f9fa" rx="8"/>
+  <rect width="1100" height="500" fill="#f8f9fa" rx="8"/>
 
   <!-- Title -->
-  <text x="400" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">ETC — Ethical Cheese Layers</text>
-  <text x="400" y="56" text-anchor="middle" font-size="12" fill="#666">Based on the Swiss Cheese Model (Reason, 1990)</text>
+  <text x="550" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">ETC — Ethical Cheese Layers (14 Layers)</text>
+  <text x="550" y="56" text-anchor="middle" font-size="12" fill="#666">Based on the Swiss Cheese Model (Reason, 1990) — Layers ordered by organisational level</text>
 
-  <!-- Arrow: Case In -->
   <defs>
     <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
       <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
@@ -20,87 +19,169 @@
     </marker>
   </defs>
 
-  <!-- Case label -->
-  <rect x="20" y="180" width="80" height="120" rx="8" fill="#dee2e6" stroke="#adb5bd" stroke-width="1.5"/>
-  <text x="60" y="232" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">CASE</text>
-  <text x="60" y="250" text-anchor="middle" font-size="11" fill="#555">/ Decision</text>
+  <!-- Level labels on left -->
+  <text x="8" y="148" font-size="8" fill="#e76f51" font-weight="bold" transform="rotate(-90,8,148)">ORG.</text>
+  <text x="8" y="248" font-size="8" fill="#2a9d8f" font-weight="bold" transform="rotate(-90,8,248)">SUPERV.</text>
+  <text x="8" y="338" font-size="8" fill="#457b9d" font-weight="bold" transform="rotate(-90,8,338)">PRECOND.</text>
+  <text x="8" y="428" font-size="8" fill="#6d6875" font-weight="bold" transform="rotate(-90,8,428)">ACT</text>
 
-  <!-- Arrow into Layer 1 -->
-  <line x1="100" y1="240" x2="130" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- CASE box -->
+  <rect x="18" y="185" width="58" height="100" rx="8" fill="#dee2e6" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="47" y="230" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">CASE</text>
+  <text x="47" y="246" text-anchor="middle" font-size="10" fill="#555">/ Decision</text>
+  <line x1="76" y1="235" x2="94" y2="235" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
 
-  <!-- Layer 1 -->
-  <rect x="132" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="168" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 1</text>
-  <text x="168" y="112" text-anchor="middle" font-size="9" fill="#555">Org. Pressure</text>
-  <!-- Holes -->
-  <ellipse cx="168" cy="165" rx="14" ry="22" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="168" cy="310" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <!-- Layer colors by Reason's level -->
+  <!-- Level 1 (org): warm orange #f4a261 - Layers 1-4 -->
+  <!-- Level 2 (supervision): teal #2a9d8f - Layers 5-7 -->
+  <!-- Level 3 (preconditions): blue #457b9d - Layers 8-10 -->
+  <!-- Level 4 (acts): purple #6d6875 - Layers 11-14 -->
 
-  <!-- Arrow Layer 1 -> 2 -->
-  <line x1="204" y1="240" x2="230" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- Layer width = 56, gap = 6, start x = 96 -->
+  <!-- x positions: 96, 158, 220, 282, 344, 406, 468, 530, 592, 654, 716, 778, 840, 902 -->
 
-  <!-- Layer 2 -->
-  <rect x="232" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="268" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 2</text>
-  <text x="268" y="112" text-anchor="middle" font-size="9" fill="#555">Oversight</text>
-  <!-- Holes -->
-  <ellipse cx="268" cy="200" rx="13" ry="20" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="268" cy="330" rx="11" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <!-- LAYER 1 -->
+  <rect x="96" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="124" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L1</text>
+  <text x="124" y="100" text-anchor="middle" font-size="7" fill="#555">Pressure</text>
+  <ellipse cx="124" cy="155" rx="12" ry="19" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="124" cy="300" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="152" y1="235" x2="158" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Arrow Layer 2 -> 3 -->
-  <line x1="304" y1="240" x2="330" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- LAYER 2 -->
+  <rect x="158" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="186" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L2</text>
+  <text x="186" y="100" text-anchor="middle" font-size="7" fill="#555">Accountab.</text>
+  <ellipse cx="186" cy="190" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="186" cy="320" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="214" y1="235" x2="220" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Layer 3 -->
-  <rect x="332" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="368" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 3</text>
-  <text x="368" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
-  <!-- Holes -->
-  <ellipse cx="368" cy="145" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="368" cy="280" rx="14" ry="22" fill="#f8f9fa" opacity="0.8"/>
+  <!-- LAYER 3 -->
+  <rect x="220" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="248" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L3</text>
+  <text x="248" y="100" text-anchor="middle" font-size="7" fill="#555">Psych. Safety</text>
+  <ellipse cx="248" cy="140" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="248" cy="270" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="276" y1="235" x2="282" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Arrow Layer 3 -> 4 -->
-  <line x1="404" y1="240" x2="430" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- LAYER 4 -->
+  <rect x="282" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
+  <text x="310" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L4</text>
+  <text x="310" y="100" text-anchor="middle" font-size="7" fill="#555">Time/Stress</text>
+  <ellipse cx="310" cy="175" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="310" cy="310" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="338" y1="235" x2="344" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Layer 4 -->
-  <rect x="432" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="468" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 4</text>
-  <text x="468" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
-  <!-- Holes -->
-  <ellipse cx="468" cy="190" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="468" cy="320" rx="13" ry="19" fill="#f8f9fa" opacity="0.8"/>
+  <!-- LAYER 5 -->
+  <rect x="344" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
+  <text x="372" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L5</text>
+  <text x="372" y="100" text-anchor="middle" font-size="7" fill="#fff">Supervision</text>
+  <ellipse cx="372" cy="165" rx="11" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="372" cy="295" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="400" y1="235" x2="406" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Arrow Layer 4 -> 5 -->
-  <line x1="504" y1="240" x2="530" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- LAYER 6 -->
+  <rect x="406" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
+  <text x="434" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L6</text>
+  <text x="434" y="100" text-anchor="middle" font-size="7" fill="#fff">Communic.</text>
+  <ellipse cx="434" cy="200" rx="12" ry="19" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="434" cy="330" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="462" y1="235" x2="468" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Layer 5 -->
-  <rect x="532" y="110" width="72" height="260" rx="6" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="568" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Layer 5</text>
-  <text x="568" y="112" text-anchor="middle" font-size="9" fill="#555">[TBD]</text>
-  <!-- Holes -->
-  <ellipse cx="568" cy="160" rx="13" ry="20" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="568" cy="300" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <!-- LAYER 7 -->
+  <rect x="468" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
+  <text x="496" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L7</text>
+  <text x="496" y="100" text-anchor="middle" font-size="7" fill="#fff">Sit. Aware.</text>
+  <ellipse cx="496" cy="150" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="496" cy="285" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="524" y1="235" x2="530" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Arrow Layer 5 -> Approved -->
-  <line x1="604" y1="240" x2="640" y2="240" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+  <!-- LAYER 8 -->
+  <rect x="530" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
+  <text x="558" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L8</text>
+  <text x="558" y="100" text-anchor="middle" font-size="7" fill="#fff">Facts</text>
+  <ellipse cx="558" cy="180" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="558" cy="310" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="586" y1="235" x2="592" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- Approved -->
-  <rect x="642" y="210" width="100" height="60" rx="8" fill="#b7e4c7" stroke="#2d6a4f" stroke-width="1.5"/>
-  <text x="692" y="236" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b4332">APPROVED</text>
-  <text x="692" y="254" text-anchor="middle" font-size="10" fill="#2d6a4f">All layers passed</text>
+  <!-- LAYER 9 -->
+  <rect x="592" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
+  <text x="620" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L9</text>
+  <text x="620" y="100" text-anchor="middle" font-size="7" fill="#fff">Bias</text>
+  <ellipse cx="620" cy="145" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="620" cy="295" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="648" y1="235" x2="654" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
 
-  <!-- FLAG arrow going down from a layer -->
-  <text x="268" y="400" text-anchor="middle" font-size="11" fill="#e63946" font-weight="bold">FLAG</text>
-  <line x1="268" y1="370" x2="268" y2="390" stroke="#e63946" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead-red)"/>
+  <!-- LAYER 10 -->
+  <rect x="654" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
+  <text x="682" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L10</text>
+  <text x="682" y="100" text-anchor="middle" font-size="7" fill="#fff">Privacy</text>
+  <ellipse cx="682" cy="195" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="682" cy="320" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="710" y1="235" x2="716" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- LAYER 11 -->
+  <rect x="716" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
+  <text x="744" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L11</text>
+  <text x="744" y="100" text-anchor="middle" font-size="7" fill="#fff">Reversibility</text>
+  <ellipse cx="744" cy="160" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="744" cy="300" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="772" y1="235" x2="778" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- LAYER 12 -->
+  <rect x="778" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
+  <text x="806" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L12</text>
+  <text x="806" y="100" text-anchor="middle" font-size="7" fill="#fff">Consistency</text>
+  <ellipse cx="806" cy="185" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="806" cy="315" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="834" y1="235" x2="840" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- LAYER 13 -->
+  <rect x="840" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
+  <text x="868" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L13</text>
+  <text x="868" y="100" text-anchor="middle" font-size="7" fill="#fff">Transparency</text>
+  <ellipse cx="868" cy="150" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="868" cy="290" rx="11" ry="18" fill="#f8f9fa" opacity="0.8"/>
+  <line x1="896" y1="235" x2="902" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- LAYER 14 -->
+  <rect x="902" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
+  <text x="930" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L14</text>
+  <text x="930" y="100" text-anchor="middle" font-size="7" fill="#fff">Proportionality</text>
+  <ellipse cx="930" cy="170" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
+  <ellipse cx="930" cy="305" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+
+  <!-- Arrow to APPROVED -->
+  <line x1="958" y1="235" x2="988" y2="235" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+
+  <!-- APPROVED -->
+  <rect x="990" y="208" width="96" height="54" rx="8" fill="#b7e4c7" stroke="#2d6a4f" stroke-width="1.5"/>
+  <text x="1038" y="230" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b4332">APPROVED</text>
+  <text x="1038" y="248" text-anchor="middle" font-size="9" fill="#2d6a4f">All layers passed</text>
+
+  <!-- FLAG arrow from Layer 6 down -->
+  <text x="434" y="400" text-anchor="middle" font-size="10" fill="#e63946" font-weight="bold">FLAG</text>
+  <line x1="434" y1="370" x2="434" y2="392" stroke="#e63946" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead-red)"/>
 
   <!-- PIOSEE box -->
-  <rect x="180" y="408" width="176" height="50" rx="8" fill="#ffdde1" stroke="#e63946" stroke-width="1.5"/>
-  <text x="268" y="428" text-anchor="middle" font-size="12" font-weight="bold" fill="#9d0208">PIOSEE Re-evaluation</text>
-  <text x="268" y="447" text-anchor="middle" font-size="10" fill="#9d0208">Problem - Interests - Options</text>
+  <rect x="344" y="408" width="184" height="44" rx="8" fill="#ffdde1" stroke="#e63946" stroke-width="1.5"/>
+  <text x="436" y="426" text-anchor="middle" font-size="11" font-weight="bold" fill="#9d0208">PIOSEE Re-evaluation</text>
+  <text x="436" y="443" text-anchor="middle" font-size="9" fill="#9d0208">Problem - Information - Options - Select - Execute - Evaluate</text>
 
   <!-- Loop back arrow -->
-  <path d="M 180 433 Q 100 433 100 300 Q 100 240 130 240" stroke="#e63946" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowhead-red)"/>
-  <text x="90" y="380" text-anchor="middle" font-size="10" fill="#e63946" transform="rotate(-90, 90, 380)">Re-enter Layer 1</text>
+  <path d="M 344 430 Q 60 430 60 320 Q 60 235 94 235" stroke="#e63946" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowhead-red)"/>
+  <text x="46" y="360" text-anchor="middle" font-size="9" fill="#e63946" transform="rotate(-90, 46, 360)">Re-enter Layer 1</text>
+
+  <!-- Legend -->
+  <rect x="96" y="468" width="10" height="10" fill="#f4a261" rx="2"/>
+  <text x="110" y="478" font-size="9" fill="#555">Organisational (L1-4)</text>
+  <rect x="240" y="468" width="10" height="10" fill="#2a9d8f" rx="2"/>
+  <text x="254" y="478" font-size="9" fill="#555">Supervision (L5-7)</text>
+  <rect x="370" y="468" width="10" height="10" fill="#457b9d" rx="2"/>
+  <text x="384" y="478" font-size="9" fill="#555">Preconditions (L8-10)</text>
+  <rect x="510" y="468" width="10" height="10" fill="#6d6875" rx="2"/>
+  <text x="524" y="478" font-size="9" fill="#555">Act (L11-14)</text>
 
   <!-- Footer -->
-  <text x="400" y="470" text-anchor="middle" font-size="10" fill="#aaa">ETC Framework — Author: Mart van der Molen — Inspired by Reason (1990) and aviation safety practice</text>
+  <text x="550" y="492" text-anchor="middle" font-size="9" fill="#aaa">ETC Framework — Author: Mart van der Molen — Based on Reason (1990) and CRM principles</text>
 </svg>
