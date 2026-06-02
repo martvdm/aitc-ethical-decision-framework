@@ -1,13 +1,30 @@
-# AITC Ethical Decision-Making Framework
-### Adaptive Integrity Through Composite Ethics
+# ETC — Ethical Trajectory Control
 
 > A layered ethical assessment model inspired by aviation safety, combining the **Swiss Cheese Model** with the **PIOSEE** ethical decision-making method.
 
 ---
 
-## What is AITC?
+## Why "Ethical Trajectory Control"?
 
-AITC is a structured framework for evaluating whether a decision, action, or system meets ethical standards. It treats ethical assessment as a set of **defensive layers** — each layer independently checks for ethical problems. When a layer detects an issue, the case is sent back to the PIOSEE process for re-evaluation.
+The name is a direct reference to **ATC — Air Traffic Control**.
+
+In aviation, ATC is the system responsible for keeping aircraft on a safe and correct course. It does not fly the plane — it monitors, guides, and intervenes when a trajectory is going wrong. Controllers work in layers: tower, approach, en-route. Each layer has a different scope, but they all share one goal: ensure the flight stays on a safe path.
+
+ETC applies the same logic to ethical decisions. Instead of aircraft, we track decisions. Instead of altitude and separation, we track ethical risk. And just like ATC, ETC does not replace the decision-maker — it provides a structured control environment around them.
+
+The word **trajectory** was chosen deliberately over "traffic":
+
+- A trajectory has a direction — ethical decisions are not static, they evolve
+- A trajectory can be corrected mid-course — that is what PIOSEE does
+- A trajectory can go off course in small, gradual steps — exactly how ethical failures happen
+
+ETC is not limited to AI. It applies to any decision where ethical stakes are high enough to warrant structured review.
+
+---
+
+## What is ETC?
+
+ETC is a structured framework for evaluating whether a decision, action, or system meets ethical standards. It treats ethical assessment as a set of **defensive layers** — each layer independently checks for ethical problems. When a layer detects an issue, the case is sent back to the PIOSEE process for re-evaluation.
 
 The key insight borrowed from aviation: no single layer is perfect, but the combination of layers greatly reduces the chance that an unethical decision "slips through."
 
@@ -15,7 +32,7 @@ The key insight borrowed from aviation: no single layer is perfect, but the comb
 
 ## The Two Pillars
 
-| Pillar | Origin | Role in AITC |
+| Pillar | Origin | Role in ETC |
 |--------|--------|--------------|
 | Swiss Cheese Model | Aviation safety (James Reason, 1990) | Provides the layered defense structure |
 | PIOSEE | Ethical decision-making methodology | Provides the structured re-evaluation process |

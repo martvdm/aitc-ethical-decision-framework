@@ -4,7 +4,7 @@
 
 PIOSEE is a structured decision-making framework originally developed for pilots to navigate complex situations under pressure. It provides a systematic method for working through a problem step by step, reducing cognitive load and improving safety in high-stakes environments.
 
-In AITC, PIOSEE is used as the re-evaluation engine: when a cheese layer raises a FLAG, PIOSEE guides the reviewer through a structured process of understanding the problem, gathering information, generating alternatives, making a selection, executing it, and verifying the result before re-entering the layer stack.
+In ETC, PIOSEE is used as the re-evaluation engine: when a cheese layer raises a FLAG, PIOSEE guides the reviewer through a structured process of understanding the problem, gathering information, generating alternatives, making a selection, executing it, and verifying the result before re-entering the layer stack.
 
 PIOSEE stands for:
 

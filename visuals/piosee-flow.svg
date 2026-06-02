@@ -85,5 +85,5 @@
   <text x="90" y="358" text-anchor="middle" font-size="10" fill="#9d0208" transform="rotate(-90, 90, 358)">NO — Restart PIOSEE</text>
 
   <!-- Footer -->
-  <text x="400" y="595" text-anchor="middle" font-size="10" fill="#aaa">AITC Framework — Author: Mart van der Molen — PIOSEE adapted from aviation ethical decision-making practice</text>
+  <text x="400" y="595" text-anchor="middle" font-size="10" fill="#aaa">ETC Framework — Author: Mart van der Molen — PIOSEE adapted from aviation ethical decision-making practice</text>
 </svg>

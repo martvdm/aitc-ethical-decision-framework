@@ -1,6 +1,6 @@
 ---
 name: Framework Feedback
-about: Report a gap, inconsistency, or unclear section in the AITC documentation
+about: Report a gap, inconsistency, or unclear section in the ETC documentation
 title: "[FEEDBACK] "
 labels: feedback
 assignees: ''

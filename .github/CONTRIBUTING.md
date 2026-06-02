@@ -7,7 +7,7 @@ Thanks for your interest in contributing. This is a framework project — contri
 | Type | Description |
 |------|-------------|
 | Layer proposal | Suggest a new ethical cheese layer with a clear question, PASS/FLAG conditions, and rationale |
-| Case study | Submit a real or anonymized case worked through the AITC model |
+| Case study | Submit a real or anonymized case worked through the ETC model |
 | Framework feedback | Point out gaps, inconsistencies, or unclear sections in the documentation |
 | Source suggestion | Suggest a peer-reviewed source or standard that strengthens or challenges the framework |
 | Translation | Translate documentation into another language |

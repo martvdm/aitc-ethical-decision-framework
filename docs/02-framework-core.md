@@ -2,7 +2,7 @@
 
 ## 2.1 Overview
 
-The AITC model combines two mechanisms:
+The ETC model combines two mechanisms:
 
 1. **Swiss Cheese Layers** — a stack of independent ethical checks, each examining the case from a different angle
 2. **PIOSEE Re-evaluation** — a structured method for going back to the drawing board when a layer catches a problem
@@ -13,7 +13,7 @@ Together they form a closed feedback loop: assess, detect, re-evaluate, re-asses
 
 James Reason's Swiss Cheese Model (1990) describes human system defenses as a series of slices of randomly-holed Swiss cheese arranged vertically and parallel to each other. The holes represent individual weaknesses in individual parts of the system, and they continually vary in size and position. The system produces failures when holes in all slices momentarily align — permitting what Reason called "a trajectory of accident opportunity."
 
-Reason identified four levels at which failures occur: Organisational influences, Unsafe supervision, Preconditions for unsafe acts, and the Unsafe acts themselves. AITC maps these four levels onto ethical equivalents, forming the basis for layer ordering in the framework (see `docs/03-ethical-layers.md`).
+Reason identified four levels at which failures occur: Organisational influences, Unsafe supervision, Preconditions for unsafe acts, and the Unsafe acts themselves. ETC maps these four levels onto ethical equivalents, forming the basis for layer ordering in the framework (see `docs/03-ethical-layers.md`).
 
 > Source: SKYbrary. *James Reason HF Model.* https://skybrary.aero/articles/james-reason-hf-model
 
@@ -25,11 +25,11 @@ Hazard -->  [Layer 1]  [Layer 2]  [Layer 3]  [Layer N]  --> Harm
                not align)    not align)    not align)    = breaks through)
 ```
 
-In AITC, the "hazard" is an ethically problematic decision, and the "holes" are blind spots in each layer's ethical check. The goal is that at least one layer catches the problem before the decision is approved.
+In ETC, the "hazard" is an ethically problematic decision, and the "holes" are blind spots in each layer's ethical check. The goal is that at least one layer catches the problem before the decision is approved.
 
 ## 2.3 The Ethical Cheese Layers
 
-Each layer in AITC is a structured question or check. A layer can have one of two outcomes:
+Each layer in ETC is a structured question or check. A layer can have one of two outcomes:
 
 | Outcome | Meaning |
 |---------|---------|

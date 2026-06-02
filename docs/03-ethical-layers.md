@@ -2,11 +2,11 @@
 
 ## 3.1 Layer Design Philosophy
 
-Layers in AITC are not abstract ethical theories — they are **practical questions** that a reviewer can answer with Yes or No. Each question targets a specific risk condition that, if left unchecked, creates an ethical blind spot.
+Layers in ETC are not abstract ethical theories — they are **practical questions** that a reviewer can answer with Yes or No. Each question targets a specific risk condition that, if left unchecked, creates an ethical blind spot.
 
 The layer ordering is inspired by James Reason's four-level failure model (1990), which identifies how accidents propagate from the top of an organization down to the point of action:
 
-| Reason's Level | Ethical Equivalent in AITC |
+| Reason's Level | Ethical Equivalent in ETC |
 |---------------|---------------------------|
 | Organisational influences | Organizational culture, pressure, incentives |
 | Unsafe supervision | Oversight and accountability |

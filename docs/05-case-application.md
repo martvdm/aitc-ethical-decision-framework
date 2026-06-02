@@ -2,7 +2,7 @@
 
 ## 5.1 How to Use This Guide
 
-This guide walks through applying the AITC framework to a concrete case. The process is the same for any domain — AI system, policy decision, product feature, organizational process.
+This guide walks through applying the ETC framework to a concrete case. The process is the same for any domain — AI system, policy decision, product feature, organizational process.
 
 **Required before you start:**
 
@@ -89,7 +89,7 @@ Track iterations:
 Document the final outcome with a summary record:
 
 ```
-AITC Assessment Summary
+ETC Assessment Summary
 -----------------------
 Case          : [Case name / ID]
 Assessed by   : [Reviewer(s)]

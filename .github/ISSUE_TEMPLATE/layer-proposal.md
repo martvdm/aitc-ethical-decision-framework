@@ -1,6 +1,6 @@
 ---
 name: Layer Proposal
-about: Propose a new ethical cheese layer for the AITC framework
+about: Propose a new ethical cheese layer for the ETC framework
 title: "[LAYER] "
 labels: layer-proposal
 assignees: ''

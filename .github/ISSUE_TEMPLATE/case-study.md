@@ -1,6 +1,6 @@
 ---
 name: Case Study Submission
-about: Submit a case worked through the AITC model (real or anonymized)
+about: Submit a case worked through the ETC model (real or anonymized)
 title: "[CASE] "
 labels: case-study
 assignees: ''
