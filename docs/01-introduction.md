@@ -1,13 +1,13 @@
 # 1. Introduction
 
 **Author:** Mart van der Molen
-**Version:** 0.1 (June 2026)
+**Version:** 0.2 (June 2026)
 
 ---
 
 ## 1.1 Name and Origin
 
-ETC stands for **Ethical Trajectory Control**. The name is a direct reference to ATC — Air Traffic Control — the system aviation uses to keep aircraft on a safe course.
+ETC stands for **Ethical Trajectory Control**. The name is a direct reference to ATC (Air Traffic Control), the system aviation uses to keep aircraft on a safe course.
 
 The parallel is intentional:
 
@@ -19,7 +19,7 @@ The parallel is intentional:
 | Intervenes when trajectory is unsafe | Flags and re-evaluates when trajectory is unethical |
 | Human judgment is legally required | Human judgment is ethically required |
 
-**Why trajectory and not traffic?** A trajectory has direction — it can drift off course gradually, in small steps that each seem acceptable. That is exactly how ethical failures happen. ATC does not just manage volume; it corrects trajectories. ETC does the same.
+**Why trajectory and not traffic?** A trajectory has direction: it can drift off course gradually, in small steps that each seem acceptable. That is exactly how ethical failures happen. ATC does not just manage volume; it corrects trajectories. ETC does the same.
 
 The framework is not limited to AI. It applies to any domain where the stakes of a wrong decision justify structured ethical review.
 
@@ -57,16 +57,16 @@ ETC stacks multiple ethical lenses as independent defensive layers. Each layer i
 - If a legal compliance layer misses something, a stakeholder impact layer might still catch it.
 - If both miss it, a transparency layer or values alignment layer may catch it.
 
-When any layer raises a flag, the case does not simply fail — it triggers a structured re-evaluation using the **PIOSEE** method. PIOSEE provides a principled process for going back to the drawing board: understanding what went wrong, exploring alternatives, and selecting a revised approach.
+When any layer raises a flag, the case does not simply fail: it triggers a structured re-evaluation using the **PIOSEE** method. PIOSEE provides a principled process for going back to the drawing board: understanding what went wrong, exploring alternatives, and selecting a revised approach.
 
 ## 1.5 Positioning
 
 ETC is designed to be:
 
-- **Domain-agnostic** — applicable to AI systems, policy decisions, product features, or organizational processes
-- **Iterative** — re-evaluation is built-in, not bolted on after failure
-- **Standards-compatible** — structured to align with NIST and ISO documentation conventions
-- **Practical** — usable by non-philosophers; layers have clear, actionable trigger conditions
+- **Domain-agnostic**: applicable to AI systems, policy decisions, product features, or organizational processes
+- **Iterative**: re-evaluation is built-in, not bolted on after failure
+- **Standards-compatible**: structured to align with NIST and ISO documentation conventions
+- **Practical**: usable by non-philosophers; layers have clear, actionable trigger conditions
 
 ## 1.6 Relationship to Existing Frameworks
 

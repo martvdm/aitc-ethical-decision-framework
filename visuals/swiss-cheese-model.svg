@@ -1,187 +1,187 @@
-<svg viewBox="0 0 1100 500" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<svg viewBox="0 0 1280 530" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
 
-  <!-- Background -->
-  <rect width="1100" height="500" fill="#f8f9fa" rx="8"/>
+  <rect width="1280" height="530" fill="#f8f9fa" rx="8"/>
 
   <!-- Title -->
-  <text x="550" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">ETC — Ethical Cheese Layers (14 Layers)</text>
-  <text x="550" y="56" text-anchor="middle" font-size="12" fill="#666">Based on the Swiss Cheese Model (Reason, 1990) — Layers ordered by organisational level</text>
+  <text x="640" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">ETC — Ethical Trajectory Control: Cheese Layer Model</text>
+  <text x="640" y="46" text-anchor="middle" font-size="10" fill="#888">14 ethical layers based on Reason's Swiss Cheese Model (1990)</text>
 
   <defs>
-    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#555"/>
     </marker>
-    <marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-      <polygon points="0 0, 10 3.5, 0 7" fill="#e63946"/>
+    <marker id="ag" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#2d6a4f"/>
     </marker>
-    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-      <polygon points="0 0, 10 3.5, 0 7" fill="#2d6a4f"/>
+    <marker id="ar" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#e63946"/>
     </marker>
   </defs>
 
-  <!-- Level labels on left -->
-  <text x="8" y="148" font-size="8" fill="#e76f51" font-weight="bold" transform="rotate(-90,8,148)">ORG.</text>
-  <text x="8" y="248" font-size="8" fill="#2a9d8f" font-weight="bold" transform="rotate(-90,8,248)">SUPERV.</text>
-  <text x="8" y="338" font-size="8" fill="#457b9d" font-weight="bold" transform="rotate(-90,8,338)">PRECOND.</text>
-  <text x="8" y="428" font-size="8" fill="#6d6875" font-weight="bold" transform="rotate(-90,8,428)">ACT</text>
+  <!-- Level group indicator lines -->
+  <line x1="100" y1="72" x2="382" y2="72" stroke="#f4a261" stroke-width="2.5"/>
+  <line x1="396" y1="72" x2="604" y2="72" stroke="#2a9d8f" stroke-width="2.5"/>
+  <line x1="618" y1="72" x2="826" y2="72" stroke="#457b9d" stroke-width="2.5"/>
+  <line x1="840" y1="72" x2="1122" y2="72" stroke="#6d6875" stroke-width="2.5"/>
+
+  <!-- Level labels above lines -->
+  <text x="241" y="67" text-anchor="middle" font-size="9" fill="#c85a16" font-weight="700">ORGANISATIONAL</text>
+  <text x="500" y="67" text-anchor="middle" font-size="9" fill="#1a7268" font-weight="700">SUPERVISION</text>
+  <text x="722" y="67" text-anchor="middle" font-size="9" fill="#1d4e6e" font-weight="700">PRECONDITIONS</text>
+  <text x="981" y="67" text-anchor="middle" font-size="9" fill="#3d3542" font-weight="700">UNSAFE ACTS</text>
 
   <!-- CASE box -->
-  <rect x="18" y="185" width="58" height="100" rx="8" fill="#dee2e6" stroke="#adb5bd" stroke-width="1.5"/>
-  <text x="47" y="230" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">CASE</text>
-  <text x="47" y="246" text-anchor="middle" font-size="10" fill="#555">/ Decision</text>
-  <line x1="76" y1="235" x2="94" y2="235" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="12" y="190" width="70" height="72" rx="6" fill="#dee2e6" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="47" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">CASE</text>
+  <text x="47" y="236" text-anchor="middle" font-size="10" fill="#555">Decision</text>
+  <line x1="82" y1="226" x2="98" y2="226" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
 
-  <!-- Layer colors by Reason's level -->
-  <!-- Level 1 (org): warm orange #f4a261 - Layers 1-4 -->
-  <!-- Level 2 (supervision): teal #2a9d8f - Layers 5-7 -->
-  <!-- Level 3 (preconditions): blue #457b9d - Layers 8-10 -->
-  <!-- Level 4 (acts): purple #6d6875 - Layers 11-14 -->
+  <!-- ===================== LAYERS ===================== -->
+  <!-- Layer rect: y=100 h=252, center_y=226, layer width=60, gap=14 -->
+  <!-- Text rotated -90 around layer center, y=230 for text baseline offset -->
 
-  <!-- Layer width = 56, gap = 6, start x = 96 -->
-  <!-- x positions: 96, 158, 220, 282, 344, 406, 468, 530, 592, 654, 716, 778, 840, 902 -->
+  <!-- L1 x=100 cx=130 -->
+  <rect x="100" y="100" width="60" height="252" rx="4" fill="#f4a261" stroke="#e76f51" stroke-width="1.5"/>
+  <text x="130" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">1</text>
+  <ellipse cx="130" cy="152" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="126" cy="308" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,130,226)" x="130" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Pressure</text>
+  <line x1="160" y1="226" x2="172" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 1 -->
-  <rect x="96" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="124" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L1</text>
-  <text x="124" y="100" text-anchor="middle" font-size="7" fill="#555">Pressure</text>
-  <ellipse cx="124" cy="155" rx="12" ry="19" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="124" cy="300" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="152" y1="235" x2="158" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L2 x=174 cx=204 -->
+  <rect x="174" y="100" width="60" height="252" rx="4" fill="#f4a261" stroke="#e76f51" stroke-width="1.5"/>
+  <text x="204" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">2</text>
+  <ellipse cx="204" cy="163" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="208" cy="296" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,204,226)" x="204" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Accountability</text>
+  <line x1="234" y1="226" x2="246" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 2 -->
-  <rect x="158" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="186" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L2</text>
-  <text x="186" y="100" text-anchor="middle" font-size="7" fill="#555">Accountab.</text>
-  <ellipse cx="186" cy="190" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="186" cy="320" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="214" y1="235" x2="220" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L3 x=248 cx=278 -->
+  <rect x="248" y="100" width="60" height="252" rx="4" fill="#f4a261" stroke="#e76f51" stroke-width="1.5"/>
+  <text x="278" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">3</text>
+  <ellipse cx="278" cy="145" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="274" cy="316" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,278,226)" x="278" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Psych. Safety</text>
+  <line x1="308" y1="226" x2="320" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 3 -->
-  <rect x="220" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="248" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L3</text>
-  <text x="248" y="100" text-anchor="middle" font-size="7" fill="#555">Psych. Safety</text>
-  <ellipse cx="248" cy="140" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="248" cy="270" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="276" y1="235" x2="282" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L4 x=322 cx=352 -->
+  <rect x="322" y="100" width="60" height="252" rx="4" fill="#f4a261" stroke="#e76f51" stroke-width="1.5"/>
+  <text x="352" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">4</text>
+  <ellipse cx="352" cy="158" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="348" cy="302" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,352,226)" x="352" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Time / Stress</text>
+  <line x1="382" y1="226" x2="394" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 4 -->
-  <rect x="282" y="100" width="56" height="270" rx="5" fill="#f4a261" stroke="#e76f51" stroke-width="1.5" opacity="0.85"/>
-  <text x="310" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L4</text>
-  <text x="310" y="100" text-anchor="middle" font-size="7" fill="#555">Time/Stress</text>
-  <ellipse cx="310" cy="175" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="310" cy="310" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="338" y1="235" x2="344" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L5 x=396 cx=426 -->
+  <rect x="396" y="100" width="60" height="252" rx="4" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5"/>
+  <text x="426" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">5</text>
+  <ellipse cx="426" cy="154" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="422" cy="310" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,426,226)" x="426" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Supervision</text>
+  <line x1="456" y1="226" x2="468" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 5 -->
-  <rect x="344" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
-  <text x="372" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L5</text>
-  <text x="372" y="100" text-anchor="middle" font-size="7" fill="#fff">Supervision</text>
-  <ellipse cx="372" cy="165" rx="11" ry="18" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="372" cy="295" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="400" y1="235" x2="406" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L6 x=470 cx=500 -->
+  <rect x="470" y="100" width="60" height="252" rx="4" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5"/>
+  <text x="500" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">6</text>
+  <ellipse cx="500" cy="168" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="504" cy="294" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,500,226)" x="500" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Communication</text>
+  <line x1="530" y1="226" x2="542" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 6 -->
-  <rect x="406" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
-  <text x="434" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L6</text>
-  <text x="434" y="100" text-anchor="middle" font-size="7" fill="#fff">Communic.</text>
-  <ellipse cx="434" cy="200" rx="12" ry="19" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="434" cy="330" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="462" y1="235" x2="468" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L7 x=544 cx=574 -->
+  <rect x="544" y="100" width="60" height="252" rx="4" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5"/>
+  <text x="574" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">7</text>
+  <ellipse cx="574" cy="147" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="570" cy="304" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,574,226)" x="574" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Sit. Awareness</text>
+  <line x1="604" y1="226" x2="616" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 7 -->
-  <rect x="468" y="100" width="56" height="270" rx="5" fill="#2a9d8f" stroke="#21867a" stroke-width="1.5" opacity="0.85"/>
-  <text x="496" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L7</text>
-  <text x="496" y="100" text-anchor="middle" font-size="7" fill="#fff">Sit. Aware.</text>
-  <ellipse cx="496" cy="150" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="496" cy="285" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="524" y1="235" x2="530" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L8 x=618 cx=648 -->
+  <rect x="618" y="100" width="60" height="252" rx="4" fill="#457b9d" stroke="#1d3557" stroke-width="1.5"/>
+  <text x="648" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">8</text>
+  <ellipse cx="648" cy="160" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="644" cy="298" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,648,226)" x="648" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Facts / Info</text>
+  <line x1="678" y1="226" x2="690" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 8 -->
-  <rect x="530" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
-  <text x="558" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L8</text>
-  <text x="558" y="100" text-anchor="middle" font-size="7" fill="#fff">Facts</text>
-  <ellipse cx="558" cy="180" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="558" cy="310" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="586" y1="235" x2="592" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L9 x=692 cx=722 -->
+  <rect x="692" y="100" width="60" height="252" rx="4" fill="#457b9d" stroke="#1d3557" stroke-width="1.5"/>
+  <text x="722" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">9</text>
+  <ellipse cx="722" cy="148" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="718" cy="312" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,722,226)" x="722" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Bias</text>
+  <line x1="752" y1="226" x2="764" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 9 -->
-  <rect x="592" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
-  <text x="620" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L9</text>
-  <text x="620" y="100" text-anchor="middle" font-size="7" fill="#fff">Bias</text>
-  <ellipse cx="620" cy="145" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="620" cy="295" rx="12" ry="18" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="648" y1="235" x2="654" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L10 x=766 cx=796 -->
+  <rect x="766" y="100" width="60" height="252" rx="4" fill="#457b9d" stroke="#1d3557" stroke-width="1.5"/>
+  <text x="796" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">10</text>
+  <ellipse cx="796" cy="164" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="792" cy="296" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,796,226)" x="796" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Privacy</text>
+  <line x1="826" y1="226" x2="838" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 10 -->
-  <rect x="654" y="100" width="56" height="270" rx="5" fill="#457b9d" stroke="#1d3557" stroke-width="1.5" opacity="0.85"/>
-  <text x="682" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L10</text>
-  <text x="682" y="100" text-anchor="middle" font-size="7" fill="#fff">Privacy</text>
-  <ellipse cx="682" cy="195" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="682" cy="320" rx="10" ry="14" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="710" y1="235" x2="716" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L11 x=840 cx=870 -->
+  <rect x="840" y="100" width="60" height="252" rx="4" fill="#6d6875" stroke="#4a4453" stroke-width="1.5"/>
+  <text x="870" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">11</text>
+  <ellipse cx="870" cy="153" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="866" cy="304" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,870,226)" x="870" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Reversibility</text>
+  <line x1="900" y1="226" x2="912" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 11 -->
-  <rect x="716" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
-  <text x="744" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L11</text>
-  <text x="744" y="100" text-anchor="middle" font-size="7" fill="#fff">Reversibility</text>
-  <ellipse cx="744" cy="160" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="744" cy="300" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="772" y1="235" x2="778" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L12 x=914 cx=944 -->
+  <rect x="914" y="100" width="60" height="252" rx="4" fill="#6d6875" stroke="#4a4453" stroke-width="1.5"/>
+  <text x="944" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">12</text>
+  <ellipse cx="944" cy="162" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="940" cy="300" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,944,226)" x="944" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Consistency</text>
+  <line x1="974" y1="226" x2="986" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 12 -->
-  <rect x="778" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
-  <text x="806" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L12</text>
-  <text x="806" y="100" text-anchor="middle" font-size="7" fill="#fff">Consistency</text>
-  <ellipse cx="806" cy="185" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="806" cy="315" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="834" y1="235" x2="840" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L13 x=988 cx=1018 -->
+  <rect x="988" y="100" width="60" height="252" rx="4" fill="#6d6875" stroke="#4a4453" stroke-width="1.5"/>
+  <text x="1018" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">13</text>
+  <ellipse cx="1018" cy="148" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="1014" cy="308" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,1018,226)" x="1018" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Transparency</text>
+  <line x1="1048" y1="226" x2="1060" y2="226" stroke="#666" stroke-width="1" marker-end="url(#a)"/>
 
-  <!-- LAYER 13 -->
-  <rect x="840" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
-  <text x="868" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L13</text>
-  <text x="868" y="100" text-anchor="middle" font-size="7" fill="#fff">Transparency</text>
-  <ellipse cx="868" cy="150" rx="10" ry="15" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="868" cy="290" rx="11" ry="18" fill="#f8f9fa" opacity="0.8"/>
-  <line x1="896" y1="235" x2="902" y2="235" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- L14 x=1062 cx=1092 -->
+  <rect x="1062" y="100" width="60" height="252" rx="4" fill="#6d6875" stroke="#4a4453" stroke-width="1.5"/>
+  <text x="1092" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#444">14</text>
+  <ellipse cx="1092" cy="157" rx="9" ry="13" fill="#f8f9fa"/>
+  <ellipse cx="1088" cy="298" rx="9" ry="13" fill="#f8f9fa"/>
+  <text transform="rotate(-90,1092,226)" x="1092" y="230" text-anchor="middle" font-size="9" fill="white" font-weight="600">Proportionality</text>
 
-  <!-- LAYER 14 -->
-  <rect x="902" y="100" width="56" height="270" rx="5" fill="#6d6875" stroke="#4a4453" stroke-width="1.5" opacity="0.85"/>
-  <text x="930" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">L14</text>
-  <text x="930" y="100" text-anchor="middle" font-size="7" fill="#fff">Proportionality</text>
-  <ellipse cx="930" cy="170" rx="10" ry="16" fill="#f8f9fa" opacity="0.8"/>
-  <ellipse cx="930" cy="305" rx="11" ry="17" fill="#f8f9fa" opacity="0.8"/>
+  <!-- Final arrow to APPROVED -->
+  <line x1="1122" y1="226" x2="1144" y2="226" stroke="#2d6a4f" stroke-width="2" marker-end="url(#ag)"/>
 
-  <!-- Arrow to APPROVED -->
-  <line x1="958" y1="235" x2="988" y2="235" stroke="#2d6a4f" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+  <!-- APPROVED box -->
+  <rect x="1146" y="200" width="118" height="52" rx="8" fill="#b7e4c7" stroke="#2d6a4f" stroke-width="1.5"/>
+  <text x="1205" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b4332">APPROVED</text>
+  <text x="1205" y="240" text-anchor="middle" font-size="10" fill="#2d6a4f">All layers passed</text>
 
-  <!-- APPROVED -->
-  <rect x="990" y="208" width="96" height="54" rx="8" fill="#b7e4c7" stroke="#2d6a4f" stroke-width="1.5"/>
-  <text x="1038" y="230" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b4332">APPROVED</text>
-  <text x="1038" y="248" text-anchor="middle" font-size="9" fill="#2d6a4f">All layers passed</text>
-
-  <!-- FLAG arrow from Layer 6 down -->
-  <text x="434" y="400" text-anchor="middle" font-size="10" fill="#e63946" font-weight="bold">FLAG</text>
-  <line x1="434" y1="370" x2="434" y2="392" stroke="#e63946" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead-red)"/>
+  <!-- FLAG indicator dropping from a middle layer (L7) -->
+  <line x1="574" y1="352" x2="574" y2="392" stroke="#e63946" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#ar)"/>
+  <text x="574" y="408" text-anchor="middle" font-size="11" fill="#e63946" font-weight="bold">FLAG</text>
 
   <!-- PIOSEE box -->
-  <rect x="344" y="408" width="184" height="44" rx="8" fill="#ffdde1" stroke="#e63946" stroke-width="1.5"/>
-  <text x="436" y="426" text-anchor="middle" font-size="11" font-weight="bold" fill="#9d0208">PIOSEE Re-evaluation</text>
-  <text x="436" y="443" text-anchor="middle" font-size="9" fill="#9d0208">Problem - Information - Options - Select - Execute - Evaluate</text>
+  <rect x="378" y="415" width="392" height="46" rx="8" fill="#ffdde1" stroke="#e63946" stroke-width="1.5"/>
+  <text x="574" y="435" text-anchor="middle" font-size="12" font-weight="bold" fill="#9d0208">PIOSEE Re-evaluation</text>
+  <text x="574" y="451" text-anchor="middle" font-size="10" fill="#9d0208">Problem · Information · Options · Select · Execute · Evaluate</text>
 
-  <!-- Loop back arrow -->
-  <path d="M 344 430 Q 60 430 60 320 Q 60 235 94 235" stroke="#e63946" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowhead-red)"/>
-  <text x="46" y="360" text-anchor="middle" font-size="9" fill="#e63946" transform="rotate(-90, 46, 360)">Re-enter Layer 1</text>
+  <!-- Return loop: left side of PIOSEE box, sweep left and up back to Layer 1 -->
+  <path d="M 378 438 L 8 438 L 8 226 L 98 226" stroke="#e63946" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#ar)"/>
+  <text transform="rotate(-90,22,342)" x="22" y="346" text-anchor="middle" font-size="9" fill="#e63946">Back to Layer 1</text>
 
   <!-- Legend -->
-  <rect x="96" y="468" width="10" height="10" fill="#f4a261" rx="2"/>
-  <text x="110" y="478" font-size="9" fill="#555">Organisational (L1-4)</text>
-  <rect x="240" y="468" width="10" height="10" fill="#2a9d8f" rx="2"/>
-  <text x="254" y="478" font-size="9" fill="#555">Supervision (L5-7)</text>
-  <rect x="370" y="468" width="10" height="10" fill="#457b9d" rx="2"/>
-  <text x="384" y="478" font-size="9" fill="#555">Preconditions (L8-10)</text>
-  <rect x="510" y="468" width="10" height="10" fill="#6d6875" rx="2"/>
-  <text x="524" y="478" font-size="9" fill="#555">Act (L11-14)</text>
+  <rect x="100" y="478" width="9" height="9" fill="#f4a261" rx="2"/>
+  <text x="113" y="487" font-size="9" fill="#555">Organisational (1-4)</text>
+  <rect x="248" y="478" width="9" height="9" fill="#2a9d8f" rx="2"/>
+  <text x="261" y="487" font-size="9" fill="#555">Supervision (5-7)</text>
+  <rect x="378" y="478" width="9" height="9" fill="#457b9d" rx="2"/>
+  <text x="391" y="487" font-size="9" fill="#555">Preconditions (8-10)</text>
+  <rect x="520" y="478" width="9" height="9" fill="#6d6875" rx="2"/>
+  <text x="533" y="487" font-size="9" fill="#555">Unsafe Acts (11-14)</text>
 
   <!-- Footer -->
-  <text x="550" y="492" text-anchor="middle" font-size="9" fill="#aaa">ETC Framework — Author: Mart van der Molen — Based on Reason (1990) and CRM principles</text>
+  <text x="640" y="515" text-anchor="middle" font-size="9" fill="#bbb">ETC Framework — Author: Mart van der Molen — Based on Reason (1990) Swiss Cheese Model and CRM principles</text>
 </svg>
